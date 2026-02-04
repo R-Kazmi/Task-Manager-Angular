@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn Angular Signals",
+      "description": "Master the new reactivity model",
+      "priority": "high",
+      "category": "Learning",
+      "completed": false,
+      "createdAt": "2025-11-13T10:00:00Z"
+    }
+  ]
+}
